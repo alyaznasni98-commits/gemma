@@ -10,7 +10,7 @@ research.
 
 This repository contains the implementation of the
 [`gemma`](https://pypi.org/project/gemma/) PyPI package. A
-[JAX](https://github.com/jax-ml/jax) library to use and fine-tune Gemma.
+[JAX](https://github.com/jax-ml/jax) library to use and fine-tune. 
 
 For examples and use cases, see our
 [documentation](https://gemma-llm.readthedocs.io/). Please
